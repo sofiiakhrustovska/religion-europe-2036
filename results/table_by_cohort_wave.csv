@@ -1,0 +1,73 @@
+"dimension","year","cohort","share","n"
+"believing",1996,"before 1930",85.8,325
+"believing",1996,"1930s",74.6,390
+"believing",1996,"1940s",74.1,375
+"believing",1996,"1950s",73,537
+"believing",1996,"1960s",76.2,453
+"believing",1996,"1970s",78.8,297
+"believing",2011,"before 1930",85.7,33
+"believing",2011,"1930s",87.8,145
+"believing",2011,"1940s",85.5,182
+"believing",2011,"1950s",89.3,270
+"believing",2011,"1960s",88.4,225
+"believing",2011,"1970s",88.5,229
+"believing",2011,"1980s",86.1,304
+"believing",2011,"1990 or later",89.7,99
+"believing",2020,"1940s",91.7,96
+"believing",2020,"1950s",87.6,200
+"believing",2020,"1960s",86,184
+"believing",2020,"1970s",81.8,233
+"believing",2020,"1980s",83.1,233
+"believing",2020,"1990 or later",77.4,190
+"belonging",1996,"before 1930",79.1,350
+"belonging",1996,"1930s",67.2,427
+"belonging",1996,"1940s",66.7,430
+"belonging",1996,"1950s",61.6,612
+"belonging",1996,"1960s",62,505
+"belonging",1996,"1970s",64.7,334
+"belonging",2006,"1930s",72.6,79
+"belonging",2006,"1940s",84.7,100
+"belonging",2006,"1950s",77.9,174
+"belonging",2006,"1960s",68.4,164
+"belonging",2006,"1970s",71.5,209
+"belonging",2006,"1980s",63.8,202
+"belonging",2011,"before 1930",81.3,33
+"belonging",2011,"1930s",83.5,145
+"belonging",2011,"1940s",84.6,182
+"belonging",2011,"1950s",86.3,270
+"belonging",2011,"1960s",84.6,225
+"belonging",2011,"1970s",86.5,229
+"belonging",2011,"1980s",84,304
+"belonging",2011,"1990 or later",85.1,99
+"belonging",2020,"1940s",96.7,89
+"belonging",2020,"1950s",97.9,185
+"belonging",2020,"1960s",98.9,163
+"belonging",2020,"1970s",97.3,200
+"belonging",2020,"1980s",96.6,206
+"belonging",2020,"1990 or later",94,154
+"practice",1996,"before 1930",24.2,356
+"practice",1996,"1930s",21.9,439
+"practice",1996,"1940s",16.5,430
+"practice",1996,"1950s",14.8,633
+"practice",1996,"1960s",16.6,524
+"practice",1996,"1970s",13.3,346
+"practice",2006,"1930s",20.4,81
+"practice",2006,"1940s",28.2,100
+"practice",2006,"1950s",22.2,175
+"practice",2006,"1960s",20.8,167
+"practice",2006,"1970s",19.9,216
+"practice",2006,"1980s",19.2,200
+"practice",2011,"before 1930",37.3,33
+"practice",2011,"1930s",33.6,145
+"practice",2011,"1940s",29,182
+"practice",2011,"1950s",23.6,270
+"practice",2011,"1960s",23.3,225
+"practice",2011,"1970s",22.6,229
+"practice",2011,"1980s",20.8,304
+"practice",2011,"1990 or later",20,99
+"practice",2020,"1940s",58,94
+"practice",2020,"1950s",46.5,208
+"practice",2020,"1960s",36.6,195
+"practice",2020,"1970s",32.5,255
+"practice",2020,"1980s",28.3,263
+"practice",2020,"1990 or later",24.3,213

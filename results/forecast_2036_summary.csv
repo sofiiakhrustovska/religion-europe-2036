@@ -1,0 +1,6 @@
+"dimension","observed_2020","forecast_2036_central","model_range_low","model_range_high","backcast_error","range_low","range_high"
+"believing",84.1,87,80.5,92.9,6.4,74.2,99.3
+"belonging",97,97.3,95.3,98.5,9.5,85.8,100
+"practice",34.8,38.3,27.9,50.8,8,19.9,58.8
+"belonging_alt",76.3,80.9,69.5,90.7,11.2,58.3,100
+"belonging_combined",NA,89.1,69.5,98.5,NA,58.3,100
