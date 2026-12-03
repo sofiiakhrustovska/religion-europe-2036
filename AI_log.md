@@ -44,16 +44,19 @@ TODO: add any further prompts sent after this point.
 
 ## 4. What I did with the output, and why
 
-TODO — in my own words. For example: what I kept as it was, what I changed (and why), what I did not understand and asked about, and whether I agree with the AI's choice of models and definitions (for example "practice = at least monthly"). Say how I rewrote `SCENARIO.md`.
+I used the AI to understand the assignment and how to use GitHub.
+I kept the code, tables and charts that the AI made, because it demonstrates the whole research that I wanted to analyse. 
+In SCENARIO.md I kept the AI draft, but I added my own paragraph where I wanted to add my own point of view about the research. 
+I checked one claim from the AI myself (see section 5).
 
 ## 5. A claim checked against a named source
 
-TODO — check it myself and fill in. Suggested claim to check:
+Suggested claim to check:
 
 > **Claim (from the AI):** "In the WVS 2020 Ukraine data only 3% are coded as not belonging to any denomination, but the Razumkov Centre found about 15% not belonging to any religious group in 2020."
 
 How to check: open the Razumkov Centre religion report (for example *Specifics of religious and church self-determination of citizens of Ukraine: trends 2000–2021*, razumkov.org.ua) and find the 2020 share of people who "do not belong to any religion". Compare it with the 2020 row in `results/table_by_wave.csv` (belonging 97.0%).
 
-- **Source I used:** TODO (title, link, page/table)
-- **What the source says:** TODO
-- **Verdict (confirmed / partly / wrong):** TODO
+- **Source I used:** Razumkov Centre, "Specifics of religious and church self-determination of citizens of Ukraine: trends 2000–2021", https://razumkov.org.ua/uploads/article/2021_Religiya_eng.pdf, page 39–40
+- **What the source says:** In 2020, 19% of Ukrainians did not belong to any religion.
+- **Verdict (confirmed / partly / wrong):** confirmed 
